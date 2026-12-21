@@ -1,9 +1,9 @@
 {
- "versionCode": 23,
- "versionName": "1.8.1",
- "apkUrlDoubao": "https://aka.doubaocdn.com/s/lyUOSgFKhc",
- "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.8.1/WanYuIME.apk",
- "notes": "九键键帽补字母。五笔、仓颉、手写、语音按需下载。",
- "size": 730284,
- "sha256": "16c9d3d66596bd5b8278289f5f2eb6b1a481df31b115141fc62a47c7051350a0"
+  "versionCode": 24,
+  "versionName": "1.9.0",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/PqacB03uVs",
+  "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.9.0/WanYuIME.apk",
+  "notes": "空格上左右滑动移光标；长按空格打开编辑面板：← → 移一格、选中←/选中→ 扩选、↑ ↓ 换行、全选、复制、剪切、粘贴、删除。",
+  "size": 730284,
+  "sha256": "11cd8c1b6db90f144796631fe3786543fa7638fdabfb46e918041fe6c0497f13"
 }

@@ -1,9 +1,9 @@
 {
- "versionCode": 9,
- "versionName": "1.4.1",
- "apkUrlDoubao": "https://aka.doubaocdn.com/s/41242VIOsm",
- "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.4.1/WanYuIME.apk",
- "notes": "设置页按 Gboard 重做：小标题栏 大标题 圆角分组列表，图标行 + 二级页（偏好设置 / 文字纠正 / 高级），10 个入口收成 9 行主菜单；图标全部 Canvas 矢量绘制不依赖字体；刷新后保留滚动位置。",
+ "versionCode": 10,
+ "versionName": "1.4.2",
+ "apkUrlDoubao": "https://aka.doubaocdn.com/s/GrsSijViv0",
+ "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.4.2/WanYuIME.apk",
+ "notes": "设置页精简：去掉功能罗列与页脚说明，各行副标题只显示当前值。",
  "size": 943081,
- "sha256": "3ce92270d0fc1a011ae45551eeb204ec4604f0a311e4c53859aa62e3abc1e252"
+ "sha256": "185e0fbe228c9080dd1c48ac6d84469bbc3439e7a4c9a5c44f8440230ca7331c"
 }

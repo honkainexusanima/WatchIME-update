@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/RtnW20o0TC",
-  "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.1.0/WanYuIME.apk",
-  "notes": "体积从 2.15MB 降到 0.89MB：内置常用 8.3 万词，低频 6.8 万词改为可下载扩展词库；繁体短语表精简（保留必要 9698 条）；生僻字改由 4.4 万字拼音表运行时合成，功能不变。新增「词库 → 扩展词库（可选）」一键安装。",
-  "size": 930793,
-  "sha256": "7bd37335ce3e2fd2994a47dae2fad6bdf2c62d96b519558738265fdf09fcf06b"
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/47WWhjTHj4",
+  "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.2.0/WanYuIME.apk",
+  "notes": "界面按 Gboard Material You 重做：无描边圆角键、3dp 键距、图标化顶栏、候选词 chip、空格内嵌语言标签、强调色回车键、分类下划线、跟随主题的长按气泡。功能不变，体积仍 0.89MB。",
+  "size": 934889,
+  "sha256": "f7f42cc2d291a9010d32cca4a65fa87b9bb852859b697c50614e821a222c021b"
 }

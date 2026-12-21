@@ -1,0 +1,32 @@
+{
+ "items": [
+  {
+   "name": "五笔86 码表",
+   "file": "wubi86.pack.gz",
+   "size": 567042,
+   "sha256": "43c970a583d531276da70488e815f40dde08391bda965b6cf07cafaaafd10bef",
+   "ver": 1,
+   "desc": "五笔 86 单字与常用词，一码到四码",
+   "url": "https://aka.doubaocdn.com/s/f0cFFjJtKV"
+  },
+  {
+   "name": "仓颉五代码表",
+   "file": "cangjie5.pack.gz",
+   "size": 165764,
+   "sha256": "02f7c0ec053585e0b899a93f40d87871228938f59d7779e7053493d667c61f42",
+   "ver": 1,
+   "desc": "仓颉五代单字码，两万九千字",
+   "url": "https://aka.doubaocdn.com/s/4sr6w5Jo9V"
+  },
+  {
+   "name": "手写模板",
+   "file": "hand.pack.gz",
+   "size": 887649,
+   "sha256": "61e346d65de63a3e2df0bd03924172f2764bdf9e7b0a5aa0209c464cbb8ea8de",
+   "ver": 1,
+   "desc": "9574 字笔迹模板，含繁体",
+   "url": "https://aka.doubaocdn.com/s/z9okwcuGPY"
+  }
+ ],
+ "ver": 1
+}

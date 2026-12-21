@@ -1,9 +1,9 @@
 {
- "versionCode": 8,
- "versionName": "1.4.0",
- "apkUrlDoubao": "https://aka.doubaocdn.com/s/T5NbH11XhQ",
- "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.4.0/WanYuIME.apk",
- "notes": "学科词库大扩充：词库从 12 个增到 40 个（新增古诗/时政/历史/政治/地理/物理/化学/生物/游戏细分 28 包，+5485 词）；下载词库改为先选分类再选词库包；索引带 group 分类与版本号，全部镜像到豆包 CDN。",
- "size": 938985,
- "sha256": "d5072d375308f18d7f34ebe220f28f69d8f8a5730c1e833f80576fa72125ea2c"
+ "versionCode": 9,
+ "versionName": "1.4.1",
+ "apkUrlDoubao": "https://aka.doubaocdn.com/s/41242VIOsm",
+ "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.4.1/WanYuIME.apk",
+ "notes": "设置页按 Gboard 重做：小标题栏 大标题 圆角分组列表，图标行 + 二级页（偏好设置 / 文字纠正 / 高级），10 个入口收成 9 行主菜单；图标全部 Canvas 矢量绘制不依赖字体；刷新后保留滚动位置。",
+ "size": 943081,
+ "sha256": "3ce92270d0fc1a011ae45551eeb204ec4604f0a311e4c53859aa62e3abc1e252"
 }

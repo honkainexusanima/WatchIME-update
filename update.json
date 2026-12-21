@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/47WWhjTHj4",
-  "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.2.0/WanYuIME.apk",
-  "notes": "界面按 Gboard Material You 重做：无描边圆角键、3dp 键距、图标化顶栏、候选词 chip、空格内嵌语言标签、强调色回车键、分类下划线、跟随主题的长按气泡。功能不变，体积仍 0.89MB。",
+  "versionCode": 4,
+  "versionName": "1.3.0",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/sUBQImLj3K",
+  "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.3.0/WanYuIME.apk",
+  "notes": "修复：表情面板显示数字、英文无法直接打字母、多词连打需把前几字拼音输全；新增简拼（nh→你好、bjdx→北京大学）与整句切分（nihaoma→你好吗、woxihuanni→我喜欢你）。",
   "size": 934889,
-  "sha256": "f7f42cc2d291a9010d32cca4a65fa87b9bb852859b697c50614e821a222c021b"
+  "sha256": "24f17826581b9d040378c592ec2382c3bb063a91fb9a4512e4a90c32f7fb9d53"
 }

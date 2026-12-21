@@ -1,9 +1,9 @@
 {
-  "versionCode": 24,
-  "versionName": "1.9.0",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/PqacB03uVs",
-  "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.9.0/WanYuIME.apk",
-  "notes": "空格上左右滑动移光标；长按空格打开编辑面板：← → 移一格、选中←/选中→ 扩选、↑ ↓ 换行、全选、复制、剪切、粘贴、删除。",
+  "versionCode": 25,
+  "versionName": "1.10.0",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/mzlV5X3PWA",
+  "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.10.0/WanYuIME.apk",
+  "notes": "偏好设置加「悬浮键盘」：键盘板离开底边、四周留缝，按住顶栏左边三横手柄上下拖动，位置会记住；点板外空白收起。",
   "size": 730284,
-  "sha256": "11cd8c1b6db90f144796631fe3786543fa7638fdabfb46e918041fe6c0497f13"
+  "sha256": "f733add1c7234d8e8e26b25624775510164b1342fcbed1222add28b0619ad6cb"
 }

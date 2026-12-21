@@ -1,9 +1,9 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/q4srS4kzDp",
-  "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.0.0/WanYuIME.apk",
-  "notes": "首个版本：26键拼音 18.3 万词条、繁简/生僻字、连续联想、表情 1900+ 与搜索、剪贴板暂存/永久、符号分类、长按数字角标分数、主题字体语言包下载、应用内更新。",
-  "size": 2245606,
-  "sha256": "7bec385213656ee00bbe5f490d4ee1046746e22038e89b0dc71f82cf5dc2a5a9"
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/RtnW20o0TC",
+  "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.1.0/WanYuIME.apk",
+  "notes": "体积从 2.15MB 降到 0.89MB：内置常用 8.3 万词，低频 6.8 万词改为可下载扩展词库；繁体短语表精简（保留必要 9698 条）；生僻字改由 4.4 万字拼音表运行时合成，功能不变。新增「词库 → 扩展词库（可选）」一键安装。",
+  "size": 930793,
+  "sha256": "7bd37335ce3e2fd2994a47dae2fad6bdf2c62d96b519558738265fdf09fcf06b"
 }

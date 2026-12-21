@@ -1,9 +1,9 @@
 {
-  "versionCode": 25,
-  "versionName": "1.10.0",
-  "apkUrlDoubao": "https://aka.doubaocdn.com/s/mzlV5X3PWA",
-  "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.10.0/WanYuIME.apk",
-  "notes": "偏好设置加「悬浮键盘」：键盘板离开底边、四周留缝，按住顶栏左边三横手柄上下拖动，位置会记住；点板外空白收起。",
-  "size": 730284,
-  "sha256": "f733add1c7234d8e8e26b25624775510164b1342fcbed1222add28b0619ad6cb"
+  "versionCode": 26,
+  "versionName": "1.10.1",
+  "apkUrlDoubao": "https://aka.doubaocdn.com/s/jV91nYUYLz",
+  "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.10.1/WanYuIME.apk",
+  "notes": "键盘底色先铺实底，不再透出后面的界面；偏好设置加「背景不透明」滑块 40–100。",
+  "size": 734380,
+  "sha256": "e7d37dcd8e714f89724d23fe4781d3266e84ca3d2d7beb466d9ed263bcce8d72"
 }

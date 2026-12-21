@@ -1,9 +1,9 @@
 {
- "versionCode": 19,
- "versionName": "1.6.1",
- "apkUrlDoubao": "https://aka.doubaocdn.com/s/lcNzaHVu5k",
- "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.6.1/WanYuIME.apk",
- "notes": "设置首页每行点开都是整页，数值就地拖动，返回一层层退。",
- "size": 980137,
- "sha256": "0f37e1df73af3dd338ea6a0b226f3e21ee69e397d0e83a35c0933725f6653334"
+ "versionCode": 20,
+ "versionName": "1.6.2",
+ "apkUrlDoubao": "https://aka.doubaocdn.com/s/Uhj5rrsKHf",
+ "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.6.2/WanYuIME.apk",
+ "notes": "已下载词库可看可删可更新，删除只删该包导入的词。",
+ "size": 984233,
+ "sha256": "2ad635f6975038f9788cc1717e0bcc97e746fbdbcda7839ef3f5d289f267c660"
 }

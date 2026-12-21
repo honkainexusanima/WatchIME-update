@@ -1,89 +1,365 @@
 {
+ "ver": 3,
  "items": [
   {
    "name": "成语词库",
    "file": "chengyu.txt",
-   "size": 311043,
-   "sha256": "dfe63cf726b8c940d8bcd9dda848285853ac0e7f56166b7cc2bcafeab1a20abd",
-   "ver": 1
+   "size": 311044,
+   "sha256": "e933c8e194d7c2f44589467f801af084701e236c18af56c7b58711bbddba7347",
+   "ver": 1,
+   "group": "通用",
+   "url": "https://aka.doubaocdn.com/s/MQbg2NZDW8"
   },
   {
    "name": "网络热词",
    "file": "network.txt",
-   "size": 2821,
-   "sha256": "479d9b342e8a838d040fae26aa15c6e9ea2498e469e8adb556adb7ef91d7d616",
-   "ver": 1
+   "size": 2822,
+   "sha256": "2f8501cc0b50c5b5fb35c89149f2b98f0f505ede9d6f71ed52a566331e9f3d30",
+   "ver": 1,
+   "group": "通用",
+   "url": "https://aka.doubaocdn.com/s/myvXRLCbXl"
   },
   {
    "name": "人名地名",
    "file": "names.txt",
-   "size": 72007,
-   "sha256": "8533174285156d9760bce6eb5746fb4e6a4900671d8f3b653eeaac53f86a0d81",
-   "ver": 1
+   "size": 72008,
+   "sha256": "02c3430afb134a590ca150865e1aae726d2e5e1d309021b34d38e7444587fceb",
+   "ver": 1,
+   "group": "通用",
+   "url": "https://aka.doubaocdn.com/s/3nvkJlszEf"
   },
   {
-   "name": "古诗文",
+   "name": "古诗文·综合",
    "file": "gushi.txt",
    "size": 8583,
    "sha256": "540b7980fc1f4f463b774e0a27fc80ccca12999ad2080ffc68c664ad49a65ff2",
-   "ver": 1
+   "ver": 1,
+   "group": "古诗",
+   "url": "https://aka.doubaocdn.com/s/8fEEyVx6ju"
   },
   {
-   "name": "时政热词",
+   "name": "古诗·先秦汉魏",
+   "file": "gushi-xianqin.txt",
+   "size": 1645,
+   "sha256": "5c4be59e6fdf28b802dca5e73d22099b2c2c5775925866d372177440eb7ae850",
+   "ver": 1,
+   "group": "古诗",
+   "url": "https://aka.doubaocdn.com/s/ylaPSLw3Xz"
+  },
+  {
+   "name": "古诗·唐诗",
+   "file": "gushi-tang.txt",
+   "size": 2666,
+   "sha256": "795d06a55694ad32eb2c1f751a1c20e3cdbbf55320e93944f483aa4f342f5a1e",
+   "ver": 1,
+   "group": "古诗",
+   "url": "https://aka.doubaocdn.com/s/JJGNrYjqVP"
+  },
+  {
+   "name": "古诗·宋词",
+   "file": "gushi-song.txt",
+   "size": 2773,
+   "sha256": "70f585c6c9bbf2af75adcba5292196f5911af1a7507475e375c780deabfe31cc",
+   "ver": 1,
+   "group": "古诗",
+   "url": "https://aka.doubaocdn.com/s/0qc0JfbIrz"
+  },
+  {
+   "name": "古诗·元曲明清",
+   "file": "gushi-yuanmingqing.txt",
+   "size": 2428,
+   "sha256": "06c7a3d6e5c0b3c1d8df9cb7cd82183a562cd6ad11c379e12431c7c8b4a690b7",
+   "ver": 1,
+   "group": "古诗",
+   "url": "https://aka.doubaocdn.com/s/opNwjLZxAf"
+  },
+  {
+   "name": "时政·综合",
    "file": "shizheng.txt",
    "size": 4665,
    "sha256": "4fae848808955169a5c2819e0af9c1d08eb223e459b161a31065d51acdbc2407",
-   "ver": 1
+   "ver": 1,
+   "group": "时政",
+   "url": "https://aka.doubaocdn.com/s/nTGHxIa4vu"
   },
   {
-   "name": "历史词库",
+   "name": "时政·政策文件",
+   "file": "shizheng-zhengce.txt",
+   "size": 2424,
+   "sha256": "47e7dfc41ac9139029cf5fa74f84c863f35bfea5028ef545b19309ab0070f586",
+   "ver": 1,
+   "group": "时政",
+   "url": "https://aka.doubaocdn.com/s/2PIfXSHKXQ"
+  },
+  {
+   "name": "时政·国际外交",
+   "file": "shizheng-guoji.txt",
+   "size": 2081,
+   "sha256": "9a3f82b5dbfdf08966bd6887fd1780cee44e4f0db3dad8e11a83442c3095c624",
+   "ver": 1,
+   "group": "时政",
+   "url": "https://aka.doubaocdn.com/s/MQrYflZN4l"
+  },
+  {
+   "name": "历史·综合",
    "file": "lishi.txt",
    "size": 3170,
    "sha256": "2f97bd83bb892574282cea3c3b689626b68e60b13fcff45783aba2f38f00549b",
-   "ver": 1
+   "ver": 1,
+   "group": "历史",
+   "url": "https://aka.doubaocdn.com/s/wimMTU8xaF"
   },
   {
-   "name": "政治词库",
+   "name": "历史·先秦秦汉",
+   "file": "lishi-xianqin.txt",
+   "size": 2423,
+   "sha256": "5732c630127730303cc669134dac57e1d236fefc75a6ee97840df346154cec6c",
+   "ver": 1,
+   "group": "历史",
+   "url": "https://aka.doubaocdn.com/s/DJvDHNt7Xo"
+  },
+  {
+   "name": "历史·魏晋隋唐",
+   "file": "lishi-suitang.txt",
+   "size": 1709,
+   "sha256": "5697a330efe545f8c000362a622736eb0b199ca6606615086e7e52658e8e8b8a",
+   "ver": 1,
+   "group": "历史",
+   "url": "https://aka.doubaocdn.com/s/pR2UKXLGss"
+  },
+  {
+   "name": "历史·宋元明清",
+   "file": "lishi-songyuan.txt",
+   "size": 2669,
+   "sha256": "5d40297874bc5fc3f8eb45f0e9acac44db95ae605d364b3768657efb8477d09e",
+   "ver": 1,
+   "group": "历史",
+   "url": "https://aka.doubaocdn.com/s/rkqbc0nZ6I"
+  },
+  {
+   "name": "历史·近现代",
+   "file": "lishi-jindai.txt",
+   "size": 2481,
+   "sha256": "ab4c25b951179b66796c01991a73e23b12cac3619dfbc05b4139cc0c46e2d673",
+   "ver": 1,
+   "group": "历史",
+   "url": "https://aka.doubaocdn.com/s/sZELSsjm5C"
+  },
+  {
+   "name": "政治·综合",
    "file": "zhengzhi.txt",
    "size": 3512,
    "sha256": "276a915bef8e2f24e11e21c02ad809fd6f1f5e3e15f01d6839d6794635c3dd6b",
-   "ver": 1
+   "ver": 1,
+   "group": "政治",
+   "url": "https://aka.doubaocdn.com/s/htHaOVYzVw"
   },
   {
-   "name": "地理词库",
+   "name": "政治·政治学理论",
+   "file": "zhengzhi-lilun.txt",
+   "size": 2420,
+   "sha256": "0b318cfff34c319e7d33cacfa182a0d3220b15cd41244508b0e1e9a809178a73",
+   "ver": 1,
+   "group": "政治",
+   "url": "https://aka.doubaocdn.com/s/hL1Uf6B6M9"
+  },
+  {
+   "name": "政治·中国制度",
+   "file": "zhengzhi-zhidu.txt",
+   "size": 1875,
+   "sha256": "c109e578c7e5d2836fa94da631d25c7566e3d0257ce66b8ba8767c343b0ef2d0",
+   "ver": 1,
+   "group": "政治",
+   "url": "https://aka.doubaocdn.com/s/4SnXZiyrjq"
+  },
+  {
+   "name": "地理·综合",
    "file": "dili.txt",
    "size": 4878,
    "sha256": "19ee57912f2b55858dd2c35f0d239eca7baec364e37d3316706486d51d413885",
-   "ver": 1
+   "ver": 1,
+   "group": "地理",
+   "url": "https://aka.doubaocdn.com/s/TQSrEnG7pb"
   },
   {
-   "name": "物理词库",
+   "name": "地理·自然地理",
+   "file": "dili-ziran.txt",
+   "size": 3886,
+   "sha256": "862eb08e64541bbebf84d4d35a6de062083c511f092371c3281c493d620e6dcc",
+   "ver": 1,
+   "group": "地理",
+   "url": "https://aka.doubaocdn.com/s/jrTLmwgvv8"
+  },
+  {
+   "name": "地理·人文地理",
+   "file": "dili-renwen.txt",
+   "size": 4240,
+   "sha256": "c26695c2befcd8889add0017c58f37720ed6dc5cdb5f7ac9baae252241c21c02",
+   "ver": 1,
+   "group": "地理",
+   "url": "https://aka.doubaocdn.com/s/VmSYpTiZR6"
+  },
+  {
+   "name": "物理·综合",
    "file": "wuli.txt",
    "size": 3228,
    "sha256": "6a400475d2cb93b771a02a5caa1058562cce4bba7e870cd72cb02ca8490d45d0",
-   "ver": 1
+   "ver": 1,
+   "group": "物理",
+   "url": "https://aka.doubaocdn.com/s/dUdzF9e6D5"
   },
   {
-   "name": "化学词库",
+   "name": "物理·力学",
+   "file": "wuli-lixue.txt",
+   "size": 2527,
+   "sha256": "0fb442bac63de127d9cbf59765ed1577e39c1088af911f4596347bc68c9ad8ef",
+   "ver": 1,
+   "group": "物理",
+   "url": "https://aka.doubaocdn.com/s/djFLqnNcAO"
+  },
+  {
+   "name": "物理·声学",
+   "file": "wuli-shengxue.txt",
+   "size": 1479,
+   "sha256": "06bc1fefeaebf21a4bec761e104bd967b9f782213eaf153f2ac65c33ab8a450d",
+   "ver": 1,
+   "group": "物理",
+   "url": "https://aka.doubaocdn.com/s/S6GiADLpDf"
+  },
+  {
+   "name": "物理·光学",
+   "file": "wuli-guangxue.txt",
+   "size": 2110,
+   "sha256": "51f3acaf76679138f09b1325d666f2c5f93b10c9504116d0c3a0b994f5e399cc",
+   "ver": 1,
+   "group": "物理",
+   "url": "https://aka.doubaocdn.com/s/UYS8qCnExL"
+  },
+  {
+   "name": "物理·电磁学",
+   "file": "wuli-dianxue.txt",
+   "size": 1614,
+   "sha256": "1e1c91d6f3fd647fcbf3a3eae0674a160168ece1f856037a3b84b73ef9684585",
+   "ver": 1,
+   "group": "物理",
+   "url": "https://aka.doubaocdn.com/s/tj5DN4cvPV"
+  },
+  {
+   "name": "物理·热学",
+   "file": "wuli-rexue.txt",
+   "size": 1654,
+   "sha256": "11d6b55c8ff0c4d888f6c8f94f123a1047c195cbf6719ab63de570bdb434f4aa",
+   "ver": 1,
+   "group": "物理",
+   "url": "https://aka.doubaocdn.com/s/s7gD2FHLsG"
+  },
+  {
+   "name": "物理·原子核物理",
+   "file": "wuli-yuanzi.txt",
+   "size": 1925,
+   "sha256": "31bf6436d61b9b529a9e8b0729e63afbadc55eb370d62ca50d09da7616575088",
+   "ver": 1,
+   "group": "物理",
+   "url": "https://aka.doubaocdn.com/s/ZvlCcR8CVO"
+  },
+  {
+   "name": "化学·综合",
    "file": "huaxue.txt",
    "size": 2946,
    "sha256": "f82c34891d400548d8baa0df206617fc8b83b3cb42e0aeacf62b9d53cd2692f7",
-   "ver": 1
+   "ver": 1,
+   "group": "化学",
+   "url": "https://aka.doubaocdn.com/s/5Iv1bx3BcA"
   },
   {
-   "name": "生物词库",
+   "name": "化学·无机与元素",
+   "file": "huaxue-wuji.txt",
+   "size": 2195,
+   "sha256": "02c75640f31718b61ae6cd89a6f9a8d2a3b51dd15785d740177713bbc607066c",
+   "ver": 1,
+   "group": "化学",
+   "url": "https://aka.doubaocdn.com/s/MVtE9JmnOb"
+  },
+  {
+   "name": "化学·有机化学",
+   "file": "huaxue-youji.txt",
+   "size": 1541,
+   "sha256": "93c74da870edb91e81fb3640ec133abc1170a8360a9a3b75239c3e0a1c624779",
+   "ver": 1,
+   "group": "化学",
+   "url": "https://aka.doubaocdn.com/s/Vd9jiryGM3"
+  },
+  {
+   "name": "生物·综合",
    "file": "shengwu.txt",
    "size": 3729,
    "sha256": "419f024cae787e3c23da3373b48ec80aab7b035c1f4630cd362dfd6007571da1",
-   "ver": 1
+   "ver": 1,
+   "group": "生物",
+   "url": "https://aka.doubaocdn.com/s/1SyBMVxXb0"
   },
   {
-   "name": "游戏词库",
+   "name": "生物·细胞与代谢",
+   "file": "shengwu-xibao.txt",
+   "size": 1497,
+   "sha256": "fffc33b77777f6b30430ac4fb20d4caaa64619cd83571098f143d4635611af95",
+   "ver": 1,
+   "group": "生物",
+   "url": "https://aka.doubaocdn.com/s/8wIGoPtonU"
+  },
+  {
+   "name": "生物·遗传与进化",
+   "file": "shengwu-yichuan.txt",
+   "size": 1470,
+   "sha256": "ec6b23c6ca39379d168c0da590fa8a2818ff9ace57e546b6fb29f4356ea57ca1",
+   "ver": 1,
+   "group": "生物",
+   "url": "https://aka.doubaocdn.com/s/SRUJdoTze9"
+  },
+  {
+   "name": "生物·稳态与生态",
+   "file": "shengwu-shengtai.txt",
+   "size": 2211,
+   "sha256": "e456664bc772ab42d65bf0a2a2f560692b179f42696daf68e8bfb8223a44b86b",
+   "ver": 1,
+   "group": "生物",
+   "url": "https://aka.doubaocdn.com/s/rXH0SIfteJ"
+  },
+  {
+   "name": "游戏·综合",
    "file": "youxi.txt",
    "size": 3471,
    "sha256": "c195aefbaea49591316ce7d967102c7d40c8c549e3b76bd6653e4429b6c20b8e",
-   "ver": 1
+   "ver": 1,
+   "group": "游戏",
+   "url": "https://aka.doubaocdn.com/s/IwvEL4ihlO"
+  },
+  {
+   "name": "游戏·米哈游",
+   "file": "youxi-mihoyo.txt",
+   "size": 3055,
+   "sha256": "6628745b70531280905b1f6a76c7d74ed6f0ec58027178c2c111d3d68cce287c",
+   "ver": 1,
+   "group": "游戏",
+   "url": "https://aka.doubaocdn.com/s/3YZLfVzTA1"
+  },
+  {
+   "name": "游戏·厂商与产品",
+   "file": "youxi-changshang.txt",
+   "size": 1343,
+   "sha256": "bb68a7c1f894017591ec4199156138fb75bd81e37f9fd6a6523a7375ba74eb73",
+   "ver": 1,
+   "group": "游戏",
+   "url": "https://aka.doubaocdn.com/s/GP3DUQVbyp"
+  },
+  {
+   "name": "游戏·类型与术语",
+   "file": "youxi-leixing.txt",
+   "size": 1943,
+   "sha256": "964c13f813075f3e544c8611e1e31d779e9398e0c186d9fb6c0345db5aa90343",
+   "ver": 1,
+   "group": "游戏",
+   "url": "https://aka.doubaocdn.com/s/sQeuGVYkR0"
   }
- ],
- "ver": 1
+ ]
 }

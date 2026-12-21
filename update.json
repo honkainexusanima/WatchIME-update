@@ -1,9 +1,9 @@
 {
- "versionCode": 20,
- "versionName": "1.6.2",
- "apkUrlDoubao": "https://aka.doubaocdn.com/s/Uhj5rrsKHf",
- "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.6.2/WanYuIME.apk",
- "notes": "已下载词库可看可删可更新，删除只删该包导入的词。",
- "size": 984233,
- "sha256": "2ad635f6975038f9788cc1717e0bcc97e746fbdbcda7839ef3f5d289f267c660"
+ "versionCode": 21,
+ "versionName": "1.7.0",
+ "apkUrlDoubao": "https://aka.doubaocdn.com/s/LOuEeJeia5",
+ "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.7.0/WanYuIME.apk",
+ "notes": "安装包小了三成，功能没动。",
+ "size": 717996,
+ "sha256": "d017b02c40cfe317881b3d9001607ad5c8b396b70d4ae6c5281cc4d0b4e41311"
 }

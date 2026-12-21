@@ -1,9 +1,9 @@
 {
- "versionCode": 12,
- "versionName": "1.5.0",
- "apkUrlDoubao": "https://aka.doubaocdn.com/s/AFpwI3FI5V",
- "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.5.0/WanYuIME.apk",
- "notes": "整句连打：分词上屏、整句候选置顶、长拼音也看得见整句。",
+ "versionCode": 13,
+ "versionName": "1.5.1",
+ "apkUrlDoubao": "https://aka.doubaocdn.com/s/utsVstZI26",
+ "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.5.1/WanYuIME.apk",
+ "notes": "候选改为全前缀扫描后按词频排，s 首选 是。",
  "size": 943081,
- "sha256": "61d34725aff73e4d35c9db559040993fe53bab857728229763b58f8600e65bcc"
+ "sha256": "137eb5b0fb129fb0c9e825673f8ff21b214e5ccad1db4e975e878414cdbdad8e"
 }

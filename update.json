@@ -1,9 +1,9 @@
 {
- "versionCode": 15,
- "versionName": "1.5.3",
- "apkUrlDoubao": "https://aka.doubaocdn.com/s/OV0YXxsApy",
- "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.5.3/WanYuIME.apk",
- "notes": "单字按常用字频重排：m → 吗、没、们。",
+ "versionCode": 16,
+ "versionName": "1.5.4",
+ "apkUrlDoubao": "https://aka.doubaocdn.com/s/UHgD37V4V4",
+ "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.5.4/WanYuIME.apk",
+ "notes": "更新检查取多源里最高的版本号。",
  "size": 955434,
- "sha256": "7e58c66093a233f2cb7003fe0a417dd2b058bbd8460c988df4a98be5376be0d7"
+ "sha256": "26dc4027c15301675ddfec657a7e108a645d8e4e0518ebd1f62637ad9d95fa3a"
 }

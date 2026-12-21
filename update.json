@@ -1,9 +1,9 @@
 {
- "versionCode": 21,
- "versionName": "1.7.0",
- "apkUrlDoubao": "https://aka.doubaocdn.com/s/LOuEeJeia5",
- "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.7.0/WanYuIME.apk",
- "notes": "安装包小了三成，功能没动。",
- "size": 717996,
- "sha256": "d017b02c40cfe317881b3d9001607ad5c8b396b70d4ae6c5281cc4d0b4e41311"
+ "versionCode": 22,
+ "versionName": "1.8.0",
+ "apkUrlDoubao": "https://aka.doubaocdn.com/s/TLC4RtHODw",
+ "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.8.0/WanYuIME.apk",
+ "notes": "新增九键、五笔、仓颉、手写、语音输入，码表和手写模板按需下载。",
+ "size": 730284,
+ "sha256": "210118ab388d12ef7a23db04749d929562f60015f033097d53e1cd9684659e13"
 }

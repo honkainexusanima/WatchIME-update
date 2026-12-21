@@ -1,9 +1,9 @@
 {
- "versionCode": 17,
- "versionName": "1.5.5",
- "apkUrlDoubao": "https://aka.doubaocdn.com/s/ZjVbVs10Nx",
- "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.5.5/WanYuIME.apk",
- "notes": "键盘大小 60–145%、高度 70–130%、剪贴板 5–200 条，都能按 1 逐个调了。",
- "size": 955434,
- "sha256": "e180fcf169799f77d2a1da0719e066d6b2a2cdef1aa418146720e46b8af6227d"
+ "versionCode": 18,
+ "versionName": "1.6.0",
+ "apkUrlDoubao": "https://aka.doubaocdn.com/s/QFe6z3eKf9",
+ "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.6.0/WanYuIME.apk",
+ "notes": "多音字：tiao 能打出调了，调整、银行、重庆按真实读音输入。",
+ "size": 967849,
+ "sha256": "8c82efce3c58f9a965ebd51a6a7b1aa6c03e410624176fba37431f9f77d610a0"
 }

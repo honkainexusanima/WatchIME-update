@@ -1,9 +1,9 @@
 {
- "versionCode": 16,
- "versionName": "1.5.4",
- "apkUrlDoubao": "https://aka.doubaocdn.com/s/UHgD37V4V4",
- "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.5.4/WanYuIME.apk",
- "notes": "更新检查取多源里最高的版本号。",
+ "versionCode": 17,
+ "versionName": "1.5.5",
+ "apkUrlDoubao": "https://aka.doubaocdn.com/s/ZjVbVs10Nx",
+ "apkUrlGithub": "https://github.com/honkainexusanima/WatchIME/releases/download/v1.5.5/WanYuIME.apk",
+ "notes": "键盘大小 60–145%、高度 70–130%、剪贴板 5–200 条，都能按 1 逐个调了。",
  "size": 955434,
- "sha256": "26dc4027c15301675ddfec657a7e108a645d8e4e0518ebd1f62637ad9d95fa3a"
+ "sha256": "e180fcf169799f77d2a1da0719e066d6b2a2cdef1aa418146720e46b8af6227d"
 }
